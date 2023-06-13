@@ -15,6 +15,6 @@
 
 ### Na qual muda o material definido do objeto para o definido via código, igual no vídeo a seguir:
 
-## [video](https://drive.google.com/drive/folders/1vlu6wZk857yU-pH9IZmVFP7gC6Q6MaZl?usp=sharing)
+## [video](https://drive.google.com/file/d/1o4u_TyH-G8OzspTKyIXam8JmL7lrCggZ/view?usp=drive_link)
 
 
